@@ -1,14 +1,14 @@
-![Super Ultimate Bravery](images/logo.png)
+![Super Ultimate Bravery](https://raw.githubusercontent.com/wiki/t2t2/super-bravery/images/logo.png)
 
 Welcome to Super Ultimate Bravery!
 
 Super Ultimate Bravery is a challenge based on [Ultimate Bravery](http://ultimate-bravery.com) where you are given a random champion, skill order and item build which you must follow.
 
-![Why](images/why.png)
+![Why](https://raw.githubusercontent.com/wiki/t2t2/super-bravery/images/why.png)
 
 The current most popluar site isn't that nice to use, as evidenced by a recent reddit thread on it:
 
-[![Reddit Thread: Are people interested in a revamped site for Ultimate Bravery?](images/reddit_thread.png)](https://redd.it/3e0tfw)
+[![Reddit Thread: Are people interested in a revamped site for Ultimate Bravery?](https://raw.githubusercontent.com/wiki/t2t2/super-bravery/images/reddit_thread.png)](https://redd.it/3e0tfw)
 
 Taking the chance of submitting something for [Riot Games API Challenge 2.0](https://developer.riotgames.com/discussion/announcements/show/2lxEyIcE), Super Ultimate Bravery is built to automatically update itself and to provide in-game item sets for all generated builds.
 
