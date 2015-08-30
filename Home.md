@@ -4,6 +4,8 @@ Welcome to Super Ultimate Bravery!
 
 Super Ultimate Bravery is a challenge based on [Ultimate Bravery](http://ultimate-bravery.com) where you are given a random champion, skill order and item build which you must follow.
 
+[![Live Demo](https://raw.githubusercontent.com/wiki/t2t2/super-bravery/images/demo.png)](http://bravery.t2t2.eu/)
+
 ![Why](https://raw.githubusercontent.com/wiki/t2t2/super-bravery/images/why.png)
 
 The current most popluar site isn't that nice to use, as evidenced by a recent reddit thread on it:
