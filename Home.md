@@ -12,6 +12,23 @@ The current most popluar site isn't that nice to use, as evidenced by a recent r
 
 Taking the chance of submitting something for [Riot Games API Challenge 2.0](https://developer.riotgames.com/discussion/announcements/show/2lxEyIcE), Super Ultimate Bravery is built to automatically update itself and to provide in-game item sets for all generated builds.
 
+![Who](https://raw.githubusercontent.com/wiki/t2t2/super-bravery/images/who.png)
 
+Originally started by [t2t2](http://github.com/t2t2) who had the idea and the initial idea fleshed out who was then joined by [tomshar](http://github.com/tomshar) to help with the UI and `dankness` of memes.
 
-Originally started by [t2t2](http://github.com/t2t2) who had the idea and the initial idea fleshed out who was then joined by [tomshar](http://github.com/tomshar) to help with primarily the UI.
+![Screenshot](https://raw.githubusercontent.com/wiki/t2t2/super-bravery/images/screenshot_title.png)
+
+![Screenshot](https://raw.githubusercontent.com/wiki/t2t2/super-bravery/images/screenshot.png)
+
+![Technology](https://raw.githubusercontent.com/wiki/t2t2/super-bravery/images/technology.png)
+
+Backend:
+
+* Framework: [Laravel Lumen](http://lumen.laravel.com/)
+* API Client: [Guzzle 6](http://docs.guzzlephp.org/en/latest/)
+
+Frontend:
+
+* [Vue.js](http://vuejs.org/)
+    * Addons: [vue-router](http://vuejs.github.io/vue-router/) and [vue-resource](https://github.com/vuejs/vue-resource)
+* Packaged together with [webpack](http://webpack.github.io/)
