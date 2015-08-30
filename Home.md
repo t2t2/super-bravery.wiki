@@ -41,3 +41,4 @@ Frontend:
     * Save user's owned champions
 	* Karma points for following build paths
 * Rating the generated build for difficulty based on champion base stats/scalings
+* Lobby to generate builds for whole room of players
