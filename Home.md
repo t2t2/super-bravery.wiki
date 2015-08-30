@@ -32,3 +32,12 @@ Frontend:
 * [Vue.js](http://vuejs.org/)
     * Addons: [vue-router](http://vuejs.github.io/vue-router/) and [vue-resource](https://github.com/vuejs/vue-resource)
 * Packaged together with [webpack](http://webpack.github.io/)
+
+![Future Ideas](https://raw.githubusercontent.com/wiki/t2t2/super-bravery/images/future.png)
+
+(Or stuff we couldn't fit in time)
+
+* User authentication <sup>(official way? Rito pls)</sup>
+    * Save user's owned champions
+	* Karma points for following build paths
+* Rating the generated build for difficulty based on champion base stats/scalings
